@@ -68,7 +68,7 @@ For each session file in `~/.claude/projects/`, the tool reads the first and las
 
 ## Part of cc-toolkit
 
-cc-session-length is tool #46 in [cc-toolkit](https://yurukusa.github.io/cc-toolkit/) — 46 free tools for Claude Code users.
+cc-session-length is tool #46 in [cc-toolkit](https://yurukusa.github.io/cc-toolkit/) — 48 free tools for Claude Code users.
 
 ---
 
