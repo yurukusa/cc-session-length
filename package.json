@@ -1,0 +1,26 @@
+{
+  "name": "cc-session-length",
+  "version": "1.0.0",
+  "description": "How long are your Claude Code sessions? Duration distribution and analysis.",
+  "type": "module",
+  "bin": {
+    "cc-session-length": "./cli.mjs"
+  },
+  "scripts": {
+    "start": "node cli.mjs"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "ai",
+    "session",
+    "productivity",
+    "analytics",
+    "cli"
+  ],
+  "author": "yurukusa",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
